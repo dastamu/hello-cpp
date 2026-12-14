@@ -30,14 +30,22 @@ pacman -S mingw-w64-clang-x86_64-gcc-compat
 sudo dnf update
 sudo dnf install g++
 ```
-## Build & Running
+## Build
 ```sh
 ./build.sh
 
 # or
-xmake run
-
+xmake f -m release
+xmake
 ```
+## Running
+```sh
+./build-g++/hello_c++??
+
+# or
+xmake run
+```
+
 ## License
 [License](LICENSE) MIT
 
