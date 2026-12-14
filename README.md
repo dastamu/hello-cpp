@@ -39,6 +39,10 @@ sudo dnf install g++
 
 xmake f -m release
 xmake
+
+# or
+cmake -S . -B .build-cmake
+cmake --build .build-cmake
 ```
 ## Running
 ```sh
