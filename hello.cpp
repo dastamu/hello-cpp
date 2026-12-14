@@ -2,8 +2,10 @@
 
 #include <iostream>
 
+using namespace std;
+
 int main() {
-  std::cout << " Hello in C++ World (" << __cplusplus << ")!\n";
+  cout << " Hello in C++ World (" << __cplusplus << ")!\n";
   return 0;
 }
 
