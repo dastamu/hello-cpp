@@ -2,7 +2,7 @@
 
 PATTS=("c++26" "c++23" "c++20" "c++17" "c++14" "c++11" "c++03" "c++98")
 
-printf " Build"
+printf " Build -"
 
 PLAT=""
 
@@ -15,8 +15,11 @@ fi
 mkdir -p .build-g++
 
 for pat in "${PATTS[@]}"; do
+  StartStamp=$(date +%s%N)
   g++ -std=${pat} hello.cpp -o .build-g++/hello_${pat}${PLAT}
-  printf "."
+  StopStamp=$(date +%s%N)
+  ms=$(( (StopStamp - StartStamp) / 1000000 ))
+  printf " ${pat}: ${ms}ms,"
 done
 
 printf " done"
