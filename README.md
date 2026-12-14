@@ -33,6 +33,10 @@ sudo dnf install g++
 ## Build & Running
 ```sh
 ./build.sh
+
+# or
+xmake run
+
 ```
 ## License
 [License](LICENSE) MIT
