@@ -33,8 +33,10 @@ sudo dnf install g++
 ## Build
 ```sh
 ./build.sh
+'Build - c++26: 1782ms, c++23: 1795ms, c++20: 1038ms, c++17: 899ms, c++14: 858ms, c++11: 813ms, c++03: 825ms, c++98: 761ms, done'
 
 # or
+
 xmake f -m release
 xmake
 ```
@@ -43,6 +45,7 @@ xmake
 ./build-g++/hello_c++??
 
 # or
+
 xmake run
 ```
 
