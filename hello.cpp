@@ -4,6 +4,7 @@
 
 int main() {
   std::cout << " Hello in C++ World (" << __cplusplus << ")!\n";
+  return 0;
 }
 
 // Build & runing
