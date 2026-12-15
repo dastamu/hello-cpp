@@ -30,6 +30,12 @@ pacman -S mingw-w64-clang-x86_64-gcc-compat
 sudo dnf update
 sudo dnf install g++
 ```
+### Debian 12/13
+```sh
+sudo apt update
+sudo apt upgrade
+sudo apt install g++
+```
 ## Build
 ```sh
 ./build.sh
