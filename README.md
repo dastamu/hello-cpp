@@ -46,7 +46,7 @@ cmake --build .build-cmake
 ```
 ## Running
 ```sh
-.build-g++/hello_c++??
+./.build-g++/hello_c++??
 
 # or
 
@@ -54,7 +54,7 @@ xmake run
 
 # or
 
-.build-cmake/hello-cpp
+./.build-cmake/hello-cpp
 ```
 
 ## License
