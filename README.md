@@ -25,12 +25,12 @@ pacman -S --needed base-devel mingw-w64-clang-x86_64-toolchain
 # minimal 896,99 MiB
 pacman -S mingw-w64-clang-x86_64-gcc-compat
 ```
-### EL 10
+### EL 8/9/10
 ```sh
 sudo dnf update
 sudo dnf install g++
 ```
-### Debian 12/13
+### Debian 11/12/13
 ```sh
 sudo apt update
 sudo apt upgrade
