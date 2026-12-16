@@ -1,0 +1,3 @@
+[submodule "libs/llogg"]
+	path = libs/llogg
+	url = git@github.com:dastamu/llogg.git
