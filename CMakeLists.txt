@@ -10,4 +10,7 @@ add_executable(${PROJ_NAME}
     src/hello.cpp
 )
 
+add_subdirectory(libs/llogg)
+target_link_libraries(${PROJ_NAME} PRIVATE llogg)
+
 target_include_directories(${PROJ_NAME} PRIVATE src)
