@@ -1,5 +1,4 @@
-.vscode
-hello_*
-.xmake/
 .build*/
 build*/
+.vscode/
+.xmake/

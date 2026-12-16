@@ -16,8 +16,8 @@ mkdir -p .build-g++
 
 for pat in "${PATTS[@]}"; do
   StartStamp=$(date +%s%N)
-  #g++ -std=${pat} hello.cpp -o .build-g++/hello_${pat}${PLAT}
-  g++ -c -m64 -fvisibility=hidden -fvisibility-inlines-hidden -O3 -std=${pat} -DNDEBUG -o .build-g++/hello.o hello.cpp
+  #g++ -std=${pat} src/hello.cpp -o .build-g++/hello_${pat}${PLAT}
+  g++ -c -m64 -fvisibility=hidden -fvisibility-inlines-hidden -O3 -std=${pat} -DNDEBUG -o .build-g++/hello.o src/hello.cpp
   g++ -o .build-g++/hello_${pat}${PLAT} .build-g++/hello.o -m64 -s
   StopStamp=$(date +%s%N)
   ms=$(( (StopStamp - StartStamp) / 1000000 ))

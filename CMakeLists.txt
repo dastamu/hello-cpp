@@ -7,7 +7,7 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_executable(${PROJ_NAME}
-    hello.cpp
+    src/hello.cpp
 )
 
 target_include_directories(${PROJ_NAME} PRIVATE src)

@@ -7,4 +7,4 @@ set_config("builddir", ".build-xmake")
 
 target("hello-cpp")
     set_kind("binary")
-    add_files("hello.cpp")
+    add_files("src/hello.cpp")
