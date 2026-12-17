@@ -1,11 +1,14 @@
 // Simple HelloWorld aplication in C++
 
 #include <iostream>
+#include "hello.hpp"
 #include "llogg.h"
 
 using namespace std;
 
 int main() {
+  cout << " " << APP_AART << "\n";
+  cout << " " << APP_NAME << " v." << APP_VER << "\n\n";
   cout << " Hello in C++ World (" << __cplusplus << ")!\n";
   llogg_trace("Trace msg");
   return 0;
