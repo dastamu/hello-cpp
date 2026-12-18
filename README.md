@@ -1,6 +1,12 @@
 # hello-cpp
 Simple HelloWorld aplication in C++
 
+## Get
+```sh
+git clone --recurse-submodules https://github.com/dastamu/hello-cpp
+git clone --recurse-submodules git@github.com:dastamu/hello-cpp.git
+```
+
 ## Dependences
 ### MSYS2 MSYS
 ```sh
