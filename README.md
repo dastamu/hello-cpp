@@ -42,6 +42,14 @@ sudo apt update
 sudo apt upgrade
 sudo apt install g++
 ```
+### Arch
+```sh
+g++
+make
+cmake
+xmake
+```
+
 ## Build
 ```sh
 ./build.sh
